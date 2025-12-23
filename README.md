@@ -1,43 +1,28 @@
-⚠️ Important:
-- Use **three backticks**
-- Write **mermaid** after the first backticks
+flowchart TD
 
----
+A[Greeting client] --> B{Has a candidate?}
 
-### Step 3: Commit the file
-Scroll down → **Commit new file**
+B -- No --> C[Offer maids.cc<br>Explain benefits]
+C --> D[Client rejects]
+C --> E[Client wants to sign]
 
----
+B -- Yes --> E
 
-### Step 4: Enable Mermaid (if needed)
-1. Go to your repo **Settings**
-2. Click **Pages**
-3. Enable **GitHub Pages**
-4. Wait 1–2 minutes
-5. Refresh README
+E --> F{New visa or Renewal?}
+F --> G[Explain prices]
+G --> H[Explain direct debit<br>+ 1000 AED salary]
 
-Now it renders.
+H --> I{Maid inside UAE?}
 
----
+I -- Outside --> J[Explain outside assistance<br>Fees & total]
+I -- Inside --> K[Calculate overstaying fees<br>Gov message follows]
 
-## OPTION 3 (BEST PRACTICE – I recommend this)
+J --> L[Visa under maids.cc guarantee]
+K --> L
 
-Use GitHub for:
-- Version control
-- Text edits
+L --> M{Questions?}
+M -- Yes --> E
+M -- No --> N[Wait for payment proof]
 
-Use draw.io for:
-- Viewing
-- Styling
-- Exporting
-
-GitHub rendering is **optional**.
-
----
-
-### Quick check
-Tell me:
-- Are you using **README.md** or another `.md` file?
-- Desktop or mobile?
-
-I’ll fix it in 1 message.
+N --> O[Create ERP profile]
+O --> P[Send agreement & receipt]
